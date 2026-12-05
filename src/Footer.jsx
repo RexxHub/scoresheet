@@ -3,7 +3,7 @@ export default function Footer({ onDark = false }) {
     <p className={`foot${onDark ? ' dark' : ''}`}>
       <img
         className="logo"
-        src="/public/logo.png"
+        src={`${import.meta.env.BASE_URL}brand/logo.png`}
         alt="Rexx Hub Logo"
         width="22"
         height="22"
