@@ -1,14 +1,19 @@
 export default function Footer({ onDark = false }) {
+  const logo = `${import.meta.env.BASE_URL}brand/logo.png`;
+
   return (
-    <p className={`foot${onDark ? ' dark' : ''}`}>
-      <img
-        className="logo"
-        src={`${import.meta.env.BASE_URL}brand/logo.png`}
-        alt="Rexx Hub Logo"
-        width="22"
-        height="22"
-      />
-      &copy; 2026 <b>Rexx Hub</b>
-    </p>
+    <footer className={`sitefooter${onDark ? ' dark' : ''}`}>
+      <div className="inner">
+        <span className="fbrand">
+          <img className="logo" src={logo} alt="" width="22" height="22" />
+          Rexx<em>Hub</em>
+        </span>
+
+        <span className="fmeta">
+          <img className="logo" src={logo} alt="" width="22" height="22" />
+          &copy; {new Date().getFullYear()}
+        </span>
+      </div>
+    </footer>
   );
 }
