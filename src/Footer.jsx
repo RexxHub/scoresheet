@@ -1,4 +1,4 @@
-   export default function Footer({ onDark = false }) {
+export default function Footer({ onDark = false }) {
   return (
     <p className={`foot${onDark ? ' dark' : ''}`}>
       <img
@@ -9,10 +9,6 @@
         height="22"
       />
       &copy; 2026 <b>Rexx Hub</b>
-    </p>
-  );
-}
-
     </p>
   );
 }
