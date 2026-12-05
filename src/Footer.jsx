@@ -3,8 +3,8 @@ export default function Footer({ onDark = false }) {
     <footer className={`sitefooter${onDark ? ' dark' : ''}`}>
       <div className="inner">
         <img
-          className="logo"
-        src={`${import.meta.env.BASE_URL}brand/logo.png`}
+          className="Logo"
+        src={`${import.meta.env.BASE_URL}Logo.png`}
           alt=""
           width="22"
           height="22"
