@@ -128,7 +128,7 @@ export default function App() {
     return () => subscription.unsubscribe();
   }, []);
 
-  // Log out for good: ask Supabase to end the session, but even if that request fails
+  // Sign Out  for good: ask Supabase to end the session, but even if that request fails
   // (blocked, offline, ad blocker) clear the saved login on this device and show the log in screen.
   const logout = async () => {
     let failed = false;
@@ -280,7 +280,7 @@ export default function App() {
       <p className="center">
         No class has been assigned to you yet. Ask the admin to assign you a subject and publish the class.<br />
         <button className="btn" onClick={refresh}>Check again</button>{' '}
-        <button className="btn alt" onClick={logout}>Log out</button>
+        <button className="btn alt" onClick={logout}>Sign Out </button>
       </p>
     );
   }
@@ -313,7 +313,7 @@ export default function App() {
         {configured && (
           <div className="me">
             <span className="who">{who}<br /><small>{isAdmin ? 'Admin' : 'Teacher'}</small></span>
-            <button className="out" onClick={logout}><Icon n="out" />Log out</button>
+            <button className="out" onClick={logout}><Icon n="out" />Sign Out </button>
           </div>
         )}
       </aside>
