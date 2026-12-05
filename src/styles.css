@@ -168,7 +168,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 .authmain .sitefooter{background:transparent;border-top:0}
 .authmain .sitefooter .inner{justify-content:center}
 @media(max-width:860px){.content{padding-bottom:110px}}
-@media(max-width:560px){.sitefooter .inner{justify-content:flex-end}}
+@media(max-width:560px){.sitefooter .inner{justify-content: right}}
 @media print{.sitefooter{display:none!important}}
 /* ===== END FOOTER ===== */
 
