@@ -1,7 +1,18 @@
-export default function Footer({ onDark = false }) {
+   export default function Footer({ onDark = false }) {
   return (
     <p className={`foot${onDark ? ' dark' : ''}`}>
-      Built by <b>Rexx Hub 2026</b>
+      <img
+        className="logo"
+        src="/static/brand/logo.png"
+        alt="Rexx Hub Logo"
+        width="22"
+        height="22"
+      />
+      &copy; <b>Rexx Hub</b>
+    </p>
+  );
+}
+
     </p>
   );
 }
