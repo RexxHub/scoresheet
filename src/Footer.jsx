@@ -8,7 +8,7 @@
         width="22"
         height="22"
       />
-      &copy; <b>Rexx Hub</b>
+      &copy; 2026 <b>Rexx Hub</b>
     </p>
   );
 }
