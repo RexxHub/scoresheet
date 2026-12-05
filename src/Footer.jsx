@@ -4,7 +4,7 @@ export default function Footer({ onDark = false }) {
       <div className="inner">
         <img
           className="logo"
-          src={`${import.meta.env.BASE_URL}/logo.png`}
+         `${import.meta.env.BASE_URL}logo.png`
           alt=""
           width="22"
           height="22"
