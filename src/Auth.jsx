@@ -24,7 +24,7 @@ export default function Auth() {
     setBusy(false);
     if (res.error) setMsg({ text: /failed to fetch|networkerror/i.test(res.error.message) ? 'Cannot reach Supabase. The Project URL is wrong, the project is paused, or your internet is down.' : res.error.message, ok: false });
     else if (mode === 'up' && !res.data.session) {
-      setMsg({ text: 'Account created. Check your email to confirm it, then log in.', ok: true });
+      setMsg({ text: 'Account created. Check your email to confirm it, then Sign In.', ok: true });
       setMode('in');
     }
   };
@@ -38,7 +38,7 @@ export default function Auth() {
       </div>
       <div className="authmain">
         <form className="auth" onSubmit={submit}>
-          <h2>{mode === 'in' ? 'Teacher log in' : 'Create a teacher account'}</h2>
+          <h2>{mode === 'in' ? 'Teacher Sign In' : 'Create a teacher account'}</h2>
           <p className="hint">{mode === 'in' ? 'Enter your details to open your class scores.' : 'Use your school email so you can recover your account.'}</p>
           {mode === 'up' && (
             <label>Full name
@@ -54,12 +54,12 @@ export default function Auth() {
           </label>
           {msg.text && <p className={msg.ok ? 'okmsg' : 'err'} role="alert">{msg.text}</p>}
           <button className="btn full" disabled={busy}>
-            {busy ? 'Please wait...' : mode === 'in' ? 'Log in' : 'Create account'}
+            {busy ? 'Please wait...' : mode === 'in' ? 'Sign In' : 'Create account'}
           </button>
           <p className="swap">
             {mode === 'in' ? 'New teacher? ' : 'Already have an account? '}
             <button type="button" className="lnk" onClick={() => { setMode(mode === 'in' ? 'up' : 'in'); setMsg({ text: '', ok: false }); }}>
-              {mode === 'in' ? 'Create an account' : 'Log in'}
+              {mode === 'in' ? 'Create an account' : 'Sign In'}
             </button>
           </p>
         </form>
